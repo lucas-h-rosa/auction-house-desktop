@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lucas-h-rosa/portfolio-web/main/docs/portfolio.schema.json",
+  "name": "Casa de Leilões",
+  "group": "Desktop",
+  "tagline": "Sistema Java para cadastrar produtos e acompanhar vendas de uma casa de leilões.",
+  "problem": "Praticar versionamento com Git e GitHub em um projeto Java do curso técnico.",
+  "solution": "Aplicação Java Swing com formulários do NetBeans e persistência em MySQL.",
+  "detail": "Cadastro, listagem, marcação de vendidos e tela dedicada aos produtos vendidos.",
+  "stack": [
+    "Java",
+    "Swing",
+    "MySQL"
+  ],
+  "status": "Em desenvolvimento",
+  "order": 8,
+  "image": "docs/cover.webp",
+  "imageAlt": "Telas de cadastro de produto e de lista de produtos da Casa de Leilões, em Java Swing."
+}
