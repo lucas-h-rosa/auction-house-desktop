@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/lucas-h-rosa/auction-house-desktop">
-    <img src="https://img.shields.io/badge/GitHub-lucas--h--rosa-181717?style=for-the-badge&logo=github">
+    <img src="https://img.shields.io/badge/GitHub-auction--house--desktop-181717?style=for-the-badge&logo=github">
   </a>
   <a href="https://www.linkedin.com/in/lucas-hochmann-rosa">
     <img src="https://img.shields.io/badge/LinkedIn-Lucas_Hochmann_Rosa-0A66C2?style=for-the-badge&logo=linkedin">
@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/MySQL-JDBC-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
   </a>
   <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge">
+    <img src="https://img.shields.io/badge/Licença-MIT-2ea44f?style=for-the-badge">
   </a>
 </p>
 
@@ -36,7 +36,7 @@ A **Casa de Leilões** simula o funcionamento básico de um sistema de leilões:
 
 ---
 
-## 🧠 Funcionalidades
+## ✨ Funcionalidades
 
 - Cadastro de produtos para leilão, com mensagens de sucesso e de erro.
 - Persistência no banco de dados.
@@ -49,19 +49,20 @@ A **Casa de Leilões** simula o funcionamento básico de um sistema de leilões:
 
 ---
 
-## 📑 Sumário
+## 🧭 Sumário
 
-- [Arquitetura](#-arquitetura)
+- [Arquitetura](#️-arquitetura)
 - [Tecnologias](#-tecnologias)
 - [Regras de construção do projeto](#-regras-de-construção-do-projeto)
-- [Requisitos](#-requisitos)
+- [Requisitos](#️-requisitos)
 - [Instalação](#-instalação)
 - [Variáveis de Ambiente](#-variáveis-de-ambiente)
-- [Execução](#-execução)
-- [Interface](#-interface)
+- [Execução](#️-execução)
+- [Interface](#️-interface)
 - [Regras de negócio](#-regras-de-negócio)
 - [Testes locais sugeridos](#-testes-locais-sugeridos)
-- [Autor](#-autor)
+- [Avisos](#️-avisos)
+- [Autor](#‍-autor)
 - [Licença](#-licença)
 
 ---
@@ -91,7 +92,7 @@ auction-house-desktop/
 
 ---
 
-## 🛠️ Tecnologias
+## 🧰 Tecnologias
 
 - Java 18+ e Java Swing (formulários do NetBeans)
 - MySQL e JDBC
@@ -207,3 +208,5 @@ Projeto de estudo: não há autenticação e a conexão com o banco é pensada p
 ## 📄 Licença
 
 Distribuído sob a licença MIT. Veja o arquivo [LICENSE](./LICENSE).
+
+---

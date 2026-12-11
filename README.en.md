@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/lucas-h-rosa/auction-house-desktop">
-    <img src="https://img.shields.io/badge/GitHub-lucas--h--rosa-181717?style=for-the-badge&logo=github">
+    <img src="https://img.shields.io/badge/GitHub-auction--house--desktop-181717?style=for-the-badge&logo=github">
   </a>
   <a href="https://www.linkedin.com/in/lucas-hochmann-rosa">
     <img src="https://img.shields.io/badge/LinkedIn-Lucas_Hochmann_Rosa-0A66C2?style=for-the-badge&logo=linkedin">
@@ -36,7 +36,7 @@
 
 ---
 
-## 🧠 Features
+## ✨ Key Features
 
 - Product registration with success and error messages.
 - Database persistence.
@@ -49,19 +49,20 @@
 
 ---
 
-## 📑 Table of Contents
+## 🧭 Table of Contents
 
-- [Architecture](#-architecture)
-- [Technologies](#-technologies)
-- [Project Build Rules](#-project-build-rules)
-- [Requirements](#-requirements)
+- [Architecture](#️-architecture)
+- [Tech Stack](#-tech-stack)
+- [Project Ground Rules](#-project-ground-rules)
+- [Requirements](#️-requirements)
 - [Installation](#-installation)
 - [Environment Variables](#-environment-variables)
-- [Running](#-running)
-- [Interface](#-interface)
+- [Usage](#️-usage)
+- [Interface](#️-interface)
 - [Business Rules](#-business-rules)
 - [Suggested Local Tests](#-suggested-local-tests)
-- [Author](#-author)
+- [Disclaimer](#️-disclaimer)
+- [Author](#‍-author)
 - [License](#-license)
 
 ---
@@ -91,7 +92,7 @@ auction-house-desktop/
 
 ---
 
-## 🛠️ Technologies
+## 🧰 Tech Stack
 
 - Java 18+ and Java Swing (NetBeans forms)
 - MySQL and JDBC
@@ -99,7 +100,7 @@ auction-house-desktop/
 
 ---
 
-## 📐 Project Build Rules
+## 📐 Project Ground Rules
 
 - **User interface and documentation in Portuguese**; commits follow Conventional Commits.
 - Class and method names (`cadastroVIEW`, `ProdutosDAO`, `venderProduto`) follow the course assignment and are therefore in Portuguese. In new projects, the logic is written in English.
@@ -148,7 +149,7 @@ The JDBC URL uses `useSSL=false`, meant for local environments.
 
 ---
 
-## ▶️ Running
+## ▶️ Usage
 
 1. Open NetBeans and go to **File → Open Project**.
 2. Select the `auction-house-desktop` folder.
@@ -207,3 +208,5 @@ Study project: there is no authentication and the database connection is meant f
 ## 📄 License
 
 Distributed under the MIT License. See [LICENSE](./LICENSE).
+
+---
